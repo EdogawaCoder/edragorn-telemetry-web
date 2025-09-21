@@ -1,59 +1,53 @@
-# CockpitDashboard
+# Cockpit Telemetry Dashboard
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.0.4.
+This repository contains the **front-end telemetry dashboard** for the **Edragorn Project**.  
+It serves as the **MVP of a cockpit-style system dashboard**, consuming telemetry data from [https://github.com/EdogawaCoder/project-edragorn-hub].  
+The focus is on responsive design, clarity, and professional data visualization.
 
-## Development server
+## Features
+- Responsive cockpit-style UI
+- Real-time telemetry data visualization
+- Sensor cards (Temperature, Energy, Speed)
+- Integrated charts (line, gauge, and trend)
+- Built with scalability and clarity in mind
 
-To start a local development server, run:
+## Tech Stack
+- Angular (standalone components)
+- Chart.js for charts and gauges
+- TypeScript, HTML, CSS
+___________________________________________________________________________________________________________________________________________________
 
+コックピット・テレメトリーダッシュボード
+
+このリポジトリは Edragornプロジェクト のための フロントエンド・テレメトリーダッシュボード です。
+既存のAPIからテレメトリーデータを取得し、システムダッシュボードのMVP として設計されています。
+レスポンシブデザイン、明確さ、そしてプロフェッショナルなデータ可視化に重点を置いています。
+
+特徴
+
+- レスポンシブなコックピット風UI
+
+- リアルタイムのテレメトリーデータ表示
+
+- センサーカード（温度、エネルギー、速度）
+
+- 統合グラフ（ライン、ゲージ、トレンド）
+
+- スケーラビリティと明確さを重視
+
+技術スタック
+
+- Angular（スタンドアロンコンポーネント）
+
+- Chart.js（チャートとゲージ用）
+
+- TypeScript, HTML, CSS
+___________________________________________________________________________________________________________________________________________________
+
+## Installation
 ```bash
+git clone https://github.com/your-username/edragorn-cockpit-dashboard.git
+cd edragorn-cockpit-dashboard
+npm install
 ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Then open http://localhost:4200/

@@ -1,0 +1,28 @@
+.card {
+  background-color: #1a1a1a;
+  border: 2px solid;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  width: 250px;       /* largura fixa */
+  height: 150px;      /* altura fixa */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 15px var(--glow, #00eaff);
+  margin: 10px;
+}
+
+.card h2 {
+  font-size: 1.2rem;
+  color: #00eaff;
+  margin-bottom: 10px;
+}
+
+.card .value {
+  font-size: 2rem;
+  font-weight: bold;
+  color: white;
+}
+

@@ -1,0 +1,45 @@
+<div class="chart">
+  <h2>{{ title }}</h2>
+
+  @if (type === 'line') {
+    <div class="temp-chart">
+    <canvas baseChart 
+            [data]="lineChartData" 
+            [options]="{ responsive: true }" 
+            [type]="'line'">
+    </canvas>
+    </div>
+  }
+
+  @if (type === 'gauge') {
+    <div class="gauge-container">
+  <canvas baseChart 
+          [data]="gaugeChartData" 
+          [options]="gaugeChartOptions" 
+          [type]="'doughnut'">
+  </canvas>
+
+  <div class="gauge-value">
+    <div class="main-value">{{ valueEnergy }}%</div>
+    <div class="sub-value">{{ 100 - valueEnergy }}%</div>
+  </div>
+</div>
+  }
+
+  @if (type === 'speed') {
+      <div class="gauge-container">
+
+    <canvas baseChart 
+            [data]="speedChartData" 
+            [options]="speedChartOptions" 
+            [type]="'doughnut'">   
+    
+    </canvas>
+   
+    <div class="gauge-value-speed"> 
+      <div class = "main-value">{{ speed }} km/h </div>
+      </div>
+    </div>     
+
+  }
+</div>

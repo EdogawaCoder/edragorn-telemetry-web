@@ -1,12 +1,33 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { SensorCardComponent } from './sensor-card/sensor-card';
+import { SensorChartComponent } from './sensor-chart/sensor-chart';
+
+
+
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [
+    SensorCardComponent, 
+    SensorChartComponent],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrls: ['./app.css']
 })
-export class App {
+export class AppComponent {
   protected title = 'cockpit-dashboard';
+
+  // Flags de exibição
+  showTemperature: boolean = true;
+  showEnergy: boolean = true;
+  showSpeed: boolean = true;
+
+  showTemperatureChart: boolean = true;
+  showEnergyChart: boolean = true;
+  showSpeedChart: boolean = true;
+
+
+  energy: string = ""; 
+  temperature: string = ""; 
+  speed: string = "";  
 }

@@ -1,0 +1,62 @@
+.chart canvas {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 500px;   /* define limite fixo */
+  max-height: 250px;
+}
+
+.temp-chart {
+  width: 100%;
+  max-width: 300px;
+  /* height: 100%; //ocupa altura igual ao gauge */
+
+}
+
+.gauge-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.gauge-value {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #00eaff;
+  text-align: center;
+  display: flex;
+  flex-direction: column; /* força os números a ficarem um embaixo do outro */
+  align-items: center;
+}
+
+.gauge-value .main-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.gauge-value .sub-value {
+  font-size: 1rem;
+  color: #aaa; /* deixa o valor secundário mais discreto */
+  margin-top: 4px; /* espaço entre eles */
+}
+
+.gauge-value-speed {
+  position: absolute;
+  top: 50%;
+  left: 51%;
+  transform: translate(-50%, -50%);
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #4da6ff;   /* azul para destacar velocidade */
+  text-shadow: 0 0 8px rgba(77, 166, 255, 0.6);
+  pointer-events: none; /* não interfere com o mouse */
+}
+
+.gauge-value-speed .main-value{
+   font-size: 1.7rem;
+  font-weight: bold;
+
+  
+}
